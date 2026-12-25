@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Project Title</title>
+<meta charset="utf-8">
+<meta name="viewport" content="target-densitydpi=device-dpi, width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, minimal-ui" />
+<style> @-ms-viewport { width: device-width; } </style>
+<link rel="stylesheet" href="vendor/reset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="multiple-scenes view-control-buttons">
+
+<div id="pano"></div>
+
+<div id="sceneList">
+  <ul class="scenes">
+    
+      <a href="javascript:void(0)" class="scene" data-id="0-">
+        <li class="text">學校大門</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="1-">
+        <li class="text">學校前庭</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="2-_">
+        <li class="text">前庭_北側門</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="3-_">
+        <li class="text">前庭_新南側門</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="4-_">
+        <li class="text">通學道道_大門旁</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="5-_">
+        <li class="text">通學步道_大榕樹</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="6-_">
+        <li class="text">通學步道_休憩桌椅</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="7-_">
+        <li class="text">前庭_師生樹</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="8-_">
+        <li class="text">前庭南側_耕心園</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="9-_">
+        <li class="text">前庭_大門旁側門</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="10-_">
+        <li class="text">前庭_有機農場</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="11-1f_">
+        <li class="text">東棟1F_穿堂</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="12-1f_">
+        <li class="text">東棟1F_穿堂</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="13-1f_">
+        <li class="text">東棟1F_南面馬賽克牆</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="14-_">
+        <li class="text">非營利幼兒園_大門遊戲場</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="15-_">
+        <li class="text">非營利幼兒園_辦公室小門</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="16-_">
+        <li class="text">運動場旁_車棚</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="17-_">
+        <li class="text">運動場旁_印度紫檀森林</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="18-">
+        <li class="text">運動場草地中央</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="19-">
+        <li class="text">籃球場中央</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="20-">
+        <li class="text">學校中庭</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="21-_">
+        <li class="text">學校中庭_水畫牆</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="22-_">
+        <li class="text">學校中庭_遊戲器材</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="23-1f_">
+        <li class="text">東棟1F_眺望中庭</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="24-1f_">
+        <li class="text">西棟1F_大樓前面</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="25-1f_">
+        <li class="text">南棟1F_東側樓梯口</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="26-_1f">
+        <li class="text">南棟_1F舊南側門</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="27-1f_">
+        <li class="text">南棟1F_東側樓梯口</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="28-3f_">
+        <li class="text">北棟3F_眺望中庭</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="29-3f_">
+        <li class="text">東棟3F_眺望前庭</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="30-3f_">
+        <li class="text">東棟3F_眺望前庭</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="31-3f_">
+        <li class="text">南棟3F_東南方眺望中庭</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="32-3f_">
+        <li class="text">南棟3F_眺望中庭</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="33-3f_">
+        <li class="text">南棟3F_西側眺望中庭</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="34-2f_">
+        <li class="text">西棟2F_眺望中庭</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="35-2f_">
+        <li class="text">東棟2F_眺望中庭</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="36-3f_">
+        <li class="text">西棟3F_眺望運動場</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="37-3f__">
+        <li class="text">南棟3F_東南方_眺望中庭</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="38-1f_">
+        <li class="text">東1F_圖書館告示牌</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="39-2f__">
+        <li class="text">東棟2F_圖書室_座椅區</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="40-2f__">
+        <li class="text">東棟2F_圖書室_閱覽區</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="41-2f__">
+        <li class="text">東棟2F_圖書室_櫃台</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="42-2f__">
+        <li class="text">東棟2F_圖書室_討論區</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="43-2f__">
+        <li class="text">東棟2F__圖書館大門</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="44-3f_">
+        <li class="text">東棟3F_東北方眺望中庭</li>
+      </a>
+    
+  </ul>
+</div>
+
+<div id="titleBar">
+  <h1 class="sceneName"></h1>
+</div>
+
+<a href="javascript:void(0)" id="autorotateToggle">
+  <img class="icon off" src="img/play.png">
+  <img class="icon on" src="img/pause.png">
+</a>
+
+<a href="javascript:void(0)" id="fullscreenToggle">
+  <img class="icon off" src="img/fullscreen.png">
+  <img class="icon on" src="img/windowed.png">
+</a>
+
+<a href="javascript:void(0)" id="sceneListToggle">
+  <img class="icon off" src="img/expand.png">
+  <img class="icon on" src="img/collapse.png">
+</a>
+
+<a href="javascript:void(0)" id="viewUp" class="viewControlButton viewControlButton-1">
+  <img class="icon" src="img/up.png">
+</a>
+<a href="javascript:void(0)" id="viewDown" class="viewControlButton viewControlButton-2">
+  <img class="icon" src="img/down.png">
+</a>
+<a href="javascript:void(0)" id="viewLeft" class="viewControlButton viewControlButton-3">
+  <img class="icon" src="img/left.png">
+</a>
+<a href="javascript:void(0)" id="viewRight" class="viewControlButton viewControlButton-4">
+  <img class="icon" src="img/right.png">
+</a>
+<a href="javascript:void(0)" id="viewIn" class="viewControlButton viewControlButton-5">
+  <img class="icon" src="img/plus.png">
+</a>
+<a href="javascript:void(0)" id="viewOut" class="viewControlButton viewControlButton-6">
+  <img class="icon" src="img/minus.png">
+</a>
+
+<script src="vendor/screenfull.min.js" ></script>
+<script src="vendor/bowser.min.js" ></script>
+<script src="vendor/marzipano.js" ></script>
+
+<script src="data.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>
